@@ -1,0 +1,183 @@
+{
+    "aws.cloudformation.telemetry.enabled": false,
+    "aws.telemetry": false,
+    "chat.agent.maxRequests": 100,
+    "chat.mcp.gallery.enabled": true,
+    "chat.viewSessions.orientation": "stacked",
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.selectedModel": "opus",
+    "diffEditor.hideUnchangedRegions.enabled": true,
+    "diffEditor.renderSideBySide": false,
+    "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+    "editor.fontFamily": "iA Writer Quattro V, JetBrains Mono",
+    "editor.fontLigatures": false,
+    "editor.fontSize": 13,
+    "editor.formatOnSave": true,
+    "editor.lineHeight": 1.3,
+    "editor.minimap.enabled": false,
+    "editor.overviewRulerBorder": false,
+    "editor.rulers": [
+        // Red rulers:
+        {
+            "column": 80,
+            "color": "#770000"
+        },
+        {
+            "column": 100,
+            "color": "#990000"
+        },
+        {
+            "column": 120,
+            "color": "#BB0000"
+        }
+        // Green rulers:
+        // {
+        //     "column": 80,
+        //     "color": "#003300"
+        // },
+        // {
+        //     "column": 100,
+        //     "color": "#005500"
+        // },
+        // {
+        //     "column": 120,
+        //     "color": "#007700"
+        // }
+    ],
+    "editor.wordWrap": "on",
+    "editor.wrappingIndent": "indent",
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.fileNesting.patterns": {
+        "*.db": "${capture}.${extname}-*",
+        "*.db3": "${capture}.${extname}-*",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.s3db": "${capture}.${extname}-*",
+        "*.sdb": "${capture}.${extname}-*",
+        "*.sqlite": "${capture}.${extname}-*",
+        "*.sqlite3": "${capture}.${extname}-*",
+        "*.ts": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+        "tsconfig.json": "tsconfig.*.json"
+    },
+    "files.autoSave": "onFocusChange",
+    "files.exclude": {
+        "**/.foam": true,
+        "**/.venv": true,
+        "**/.vscode": true,
+        "_layouts/": true,
+        "_site/**": true
+    },
+    "files.insertFinalNewline": true,
+    "files.trimTrailingWhitespace": true,
+    "foam.edit.linkReferenceDefinitions": "withExtensions",
+    "git.confirmSync": false,
+    "git.enableSmartCommit": true,
+    "git.enableStatusBarSync": false,
+    "git.postCommitCommand": "sync",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "gitlab.duoAgentPlatform.enabled": false,
+    "gitlab.duoChat.enabled": false,
+    "gitlab.duoCodeSuggestions.enabled": false,
+    "markdownlint.config": {
+        "default": true,
+        "MD004": {
+            "style": "consistent"
+        },
+        "MD007": {
+            "indent": 2
+        },
+        "MD013": false,
+        "MD022": true,
+        "MD024": true,
+        "MD025": {
+            "level": 1
+        },
+        "MD026": true,
+        "MD029": {
+            "style": "ordered"
+        },
+        "MD032": true,
+        "MD033": false,
+        "MD041": true,
+        "MD060": {
+            "style": "compact"
+        }
+    },
+    "projectManager.git.baseFolders": [
+        "~/projects"
+    ],
+    "python.analysis.typeCheckingMode": "standard",
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false,
+    "redhat.telemetry.enabled": false,
+    "remote.SSH.defaultExtensions": [
+        "amazonwebservices.aws-toolkit-vscode"
+    ],
+    "scm.countBadge": "off",
+    "simpleBrowser.useIntegratedBrowser": true,
+    "sonarlint.automaticAnalysis": true,
+    "terminal.integrated.fontFamily": "iA Writer Mono V",
+    "terminal.integrated.fontSize": 11,
+    "terminal.integrated.shellIntegration.enabled": true,
+    "window.autoDetectColorScheme": true,
+    "window.density.editorTabHeight": "compact",
+    "window.zoomLevel": 0.05,
+    "workbench.activityBar.location": "top",
+    "workbench.browser.openLocalhostLinks": true,
+    "workbench.colorTheme": "Experimental Dark",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.preferredDarkColorTheme": "Experimental Dark",
+    "workbench.preferredLightColorTheme": "Experimental Light",
+    "workbench.startupEditor": "none",
+    "yaml.customTags": [
+        "!And",
+        "!Base64",
+        "!Equals",
+        "!FindInMap",
+        "!GetAtt",
+        "!If",
+        "!ImportValue",
+        "!Join",
+        "!Not",
+        "!Or",
+        "!Ref",
+        "!Select",
+        "!Split",
+        "!Sub"
+    ],
+    "yaml.schemas": {
+        "https://json.schemastore.org/cloudformation.json": "cloudformation/*.yaml"
+    },
+    "[dockercompose]": {
+        "editor.autoIndent": "advanced",
+        "editor.defaultFormatter": "redhat.vscode-yaml",
+        "editor.insertSpaces": true,
+        "editor.quickSuggestions": {
+            "comments": false,
+            "other": true,
+            "strings": true
+        },
+        "editor.tabSize": 2
+    },
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "[markdown]": {
+        "diffEditor.ignoreTrimWhitespace": false,
+        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint",
+        "editor.quickSuggestions": {
+            "comments": false,
+            "other": true,
+            "strings": false
+        }
+    },
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    }
+}
